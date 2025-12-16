@@ -1,11 +1,11 @@
 import type { IconMap, SocialLink, Site } from '@/types'
 
 export const SITE: Site = {
-  title: 'astro-erudite',
+  title: 'Julian\'s blog',
   description:
-    'astro-erudite is a opinionated, unstyled blogging template—built with Astro, Tailwind, and shadcn/ui.',
+    'A blog about software and stuff, by Julian Lord',
   href: 'https://astro-erudite.vercel.app',
-  author: 'jktrn',
+  author: 'Julian Lord',
   locale: 'en-US',
   featuredPostCount: 2,
   postsPerPage: 3,
